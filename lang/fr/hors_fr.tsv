@@ -1,0 +1,287 @@
+#! adr <TAB> texte (voir tools/hors.py : '|' = ligne de 12 colonnes, '·' = espace, '~' = retour à la ligne auto)
+#! --- aides du menu du Domus (pointeurs : relogeables)
+0378ce	~$Sauvegarde la partie.
+0378e4	~$Les SAS que tu as déjà croisés.
+03790a	~$Combat en réseau à plusieurs.
+037920	~$Mini-jeu : gagne de l'argent.
+037946	~$Partir en Mission N.
+03795e	~$Partir en Mission S.
+037976	~$Équipe ton SAS de nouvelles pièces.
+03799c	~$Achète et vends des pièces.
+#! --- menu du Domus (char[11])
+0379ce	$MAGASIN
+0379d9	$ÉQUIPER
+0379e4	$MISS.S
+0379ef	$MISS.N
+0379fa	$MINIJEU
+037a05	$RÉSEAU
+037a10	$SAS VUS
+037a1b	$SAUVER
+#! --- sauvegarde
+037a3a	$Sauvegarder|la partie ?||·Oui··Non····
+037a6c	~$Les données précédentes seront perdues.
+037aa2	$Confirmer ?|||·Oui··Non····
+037ad4	$Charge max.|dépassée !
+037af8	$Équipe ton|SAS.
+037b0a	$Charge max.|dépassée !
+037b2e	$Équipe ton|SAS.
+037b40	$Charge max.|dépassée !
+037b64	$Équipe ton|SAS.
+037b86	$Choisis une|option.
+037b9c	$Choisis une|option.
+037bb6	·Oui··Non
+037bc0	$Choisis une|option.
+037bd6	$Choisis une|option.
+037bec	$Allez !
+037cec	$OK ?
+037cf4	·Oui··Non
+037cfe	$OK ?
+037d06	·Oui··Non
+#! --- clavier et choix de départ
+037d10	$retour
+037d18	$espace
+037d20	#ENTRÉE
+037d3a	$Choisis ton
+037d48	$Navicom.····
+037d56	$Choisis ton
+037d64	$sous-marin.
+037ef2	#Jet.:%7ld#Exp.:%7ld
+#! --- sonar
+038032	$FIN
+038044	#ÉMERGE
+03804c	$PLONGE
+0380a8	Mauvais·····signal !!
+#! --- catégories (pointeurs)
+03846a	$ARMEMENT
+038484	$OXYDANT
+03848e	$PILE-C
+038496	$CARBU.
+03849c	$BATTERIE
+0384a6	$MOT.ÉL.
+0384ae	$MOTEUR
+0384b6	$COQUE
+0384bc	$ACHETER
+0384cc	$VENDRE
+0384dc	$SORTIR
+#! --- listes de la boutique (16 octets)
+03854c	$COQUE
+03855d	$MOTEUR
+03856e	$MOT.ÉLEC.
+03857f	$PILE COMB.
+038590	$BATTERIE
+0385a1	$RÉS.CARBU.
+0385b2	$RÉS.OXYD.
+0385c3	$RÉS.D'AIR
+0385d4	$ARME
+0385f6	$NAVI
+038607	$CONSEILLÉ
+038618	$ANNULER
+03863a	$COQUE
+03864b	$MOTEUR
+03865c	$MOT.ÉLEC.
+03866d	$PILE COMB.
+03867e	$BATTERIE
+03868f	$RÉS.CARBU.
+0386a0	$RÉS.OXYD.
+0386b1	$RÉS.D'AIR
+0386c2	$ARME
+0386f5	$ANNULER
+038718	$MISSILE
+038729	$TORPILLE
+03873a	$TORP.GUID.
+03874b	$MINE
+03875c	$GRENADE
+03876d	$LEURRE
+038790	$Acheté !
+03879a	$Vendu!
+0387aa	$OK ?
+0387b2	·Oui··Non
+0387bc	$OK ?
+0387c4	·Oui··Non
+0387ce	$Combien ?
+0387da	$Combien ?
+#! --- caractéristiques (largeur fixe)
+03881a	TAIL.
+03882e	PV···
+038840	AUT··
+03884a	PUIS.
+03885c	AUT··
+038866	PUIS.
+0388ea	ATT··
+0388f4	VIT··
+038918	PV···
+03892a	AUT··
+038934	PUIS.
+038946	AUT··
+038950	PUIS.
+0389d4	ATT··
+0389de	VIT··
+#! --- boutique : messages
+038a24	~#Acheter des pièces.
+038a42	~#Vendre des pièces.
+038a62	~#Retour au dock.
+038a7a	$Annuler les|modifs.
+038a90	$Que veux-tu|acheter ?
+038aaa	$Que veux-tu|vendre ?
+038aca	~#Coque du SAS.
+038ade	~$Ne marche pas en plongée.
+038b04	~$Marche en plongée, sans carburant.
+038b36	$Plongée avec|oxydant.
+038b58	~$Silencieux, marche en plongée.
+038b7a	~#Carburant des moteurs Walter et normaux.
+038ba8	~#Oxydant des moteurs Walter et piles.
+038bda	~#Batterie de secours.
+038bf0	~#Stocke le courant du moteur élec.
+038c1c	~#Réserve d'air.
+038c34	$Ballast|largable :|remonte|vite !
+038c60	~#Missile Frappe les ennemis en surface.
+038c8e	#Torpille|guidée sur|le bruit.
+038cbe	#Torpille :|vise devant.
+038ce0	#Mine|Frappe les|ennemis|au-dessus.
+038d10	#Grenade|Frappe les|ennemis|dessous.
+038d40	~#Bruit fort qui leurre l'ennemi.
+038d6e	~#Ton copilote.
+038d86	~$Inventaire plein.
+038daa	~$Inventaire plein.
+038dce	~$Inventaire plein.
+038df2	$%d maximum.
+038e08	~$Déjà équipé.
+038e20	~$Tu as déjà la même.
+038e50	$Que veux-tu|acheter ?
+038e6a	~$Pas assez d'argent.
+038e96	~$Pas assez d'argent.
+038eb6	$Que veux-tu|acheter ?
+038ed0	~$Pas de coque équipée.
+038ee8	~$Coque inconnue équipée.
+038f0c	~$Pas assez d'argent.
+038f2c	~$Inventaire plein !
+038f58	~$Tu as déjà le kit conseillé.
+038f82	~$Le kit conseillé est déjà équipé.
+038fb2	~$Kit conseillé acheté !
+038fe0	$Que veux-tu|acheter ?
+038ffc	~$Aucune pièce en stock.
+039022	$Que veux-tu|vendre ?
+039046	$Que veux-tu|vendre ?
+039066	~#Missile Frappe les ennemis en surface.
+039094	#Torpille|guidée sur|le bruit.
+0390c4	#Torpille :|vise devant.
+0390e6	#Mine|Frappe les|ennemis|au-dessus.
+039116	#Grenade|Frappe les|ennemis|dessous.
+039146	~#Bruit fort qui leurre l'ennemi.
+039174	$Que veux-tu|acheter ?
+0391e2	~#Acheter des pièces.
+039236	·Sauvegarde
+039246	corrompue.
+039258	#SAUVEG.
+#! --- noms d'ennemis
+03c210	#Monstre
+03c244	#Amibe
+03c25e	#Clione
+040522	Cible:
+04052a	PV···:%6ld
+040536	PV···:··????
+0405d0	#Réparé
+040ca0	Automate
+040caf	Monstre
+040cbe	Hollandais
+040ccd	Clione
+040cdc	Amibe
+040d3e	Les SAS
+040d48	déjà
+040d52	vus !
+040d58	TAIL
+040d5e	PRIX
+040d64	PV
+#! --- messages isolés
+03fca0	~$Détruis les deux derniers Gardiens !
+03ff2a	~$Détruis le Gardien !
+0401b4	~$Arrête Na Louadch !
+#! --- écran d'équipement (chaînes tassées, '¶' = retour à la ligne, tout relogeable)
+04136e	ÉQUIP.
+041374	MUNIT.
+041378	ÉTAT
+041380	KIT
+041388	VIDER
+04138e	FIN
+0413ca	COQUE
+0413d0	MOTEUR
+0413d8	MOT.ÉL.
+0413de	PILE-C
+0413e6	BATTERIE
+0413ee	RÉS.CARB
+0413f6	RÉS.OXY.
+041400	RÉS.AIR
+04140a	ARME 1
+041412	ARME 2
+04141a	ARME 3
+041422	BALLAST
+04142a	NAVICOM
+04149a	TAIL.¶¶BRUIT¶¶DENS.¶¶EXP.
+0414b4	TAIL.  0
+0414be	TAIL.¶¶BRUIT¶¶AUT.¶¶PUIS.
+0414d6	TAIL.¶¶CAP.
+0414e2	TAIL.¶¶PUIS.
+0414f0	TAIL.¶¶PUIS.¶¶AUTON.
+041506	CHIM.
+04150e	NUCL.
+041518	CYCLE-W
+041520	MOT.ÉL.
+041536	TAIL.¶¶BRUIT¶¶FORCE¶¶MAX.¶¶VIT.¶¶    ##¶¶ÉQUIP
+041568	BAL.¶¶TAIL.¶¶    ##¶¶ÉQUIP
+04158a	RETOUR
+041592	MAX.¶¶ACT.¶¶DISP
+0415a2	NON¶ÉQUIPÉ
+0415b0	RIEN
+0415c2	ÉQUIP.
+0415c8	Impossible¶de choisir ce¶kit conseillé.
+0415f0	Équipe ton SAS.
+041600	Utiliser le¶kit¶conseillé ?
+041630	Valider cet¶équipement ?
+041658	Annuler¶vraiment¶l'équipement ?
+041682	NON  OUI
+041690	Impossible¶d'attaquer¶avec ça.
+0416b4	Charge max.¶dépassée.
+0416d0	Pas de¶Navicom¶équipé.
+0416f4	Pas de moteur¶équipé.
+04170c	Pas de¶réservoir de¶carburant.
+041726	Pas de moteur¶électrique.
+04173c	Pas de¶batterie.
+041754	Pas de pile à¶combustible.
+041772	Pas¶d'oxydant.
+04178c	Pas de¶réserve d'air.
+0417a6	Ni pile à¶combustible¶ni batterie.
+0417ce	Aucune arme¶équipée.
+0417e8	Trop¶d'armes¶équipées.
+041848	Ton SAS est¶plein.¶
+04185e	Maximum :¶20.
+041874	Maximum :¶12.
+04188a	Maximum :¶3.
+0418a0	Maximum :¶2.
+0418b6	Maximum :¶3.
+0418cc	Maximum :¶2.
+0418e2	Maximum :¶2.
+0418f8	Maximum :¶2.
+041924	Maximum :¶1.
+04193a	Maximum :¶8.
+041988	Impossible¶de prendre¶ça !¶
+04199e	Impossible de¶les retirer !¶
+0419b8	Trop de¶coques !
+0419c8	Trop de¶Navicoms !
+0419d8	Trop de¶moteurs !
+0419ea	Trop de¶piles !
+0419fc	Trop de¶moteurs élec. !
+041a0c	Trop de¶batteries !
+041a1e	Trop de¶réservoirs !
+041a32	Trop de¶rés. d'oxydant !
+041a46	Trop de¶rés. d'air !
+041a5a	Trop de¶ballasts !
+041a6c	Trop¶d'armes !
+041ab2	MISSILE
+041aba	TORP.G
+041ac2	TORPIL.
+041aca	MINE
+041ad0	GREN.
+041ad6	LEURRE
+041c96	BRUIT
+04190e	Maximum :¶2.
+040d68	Note totale
