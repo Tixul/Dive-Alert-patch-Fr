@@ -43,8 +43,8 @@
 037d20	#ENTRÉE
 037d3a	$Choisis ton
 037d48	$Navicom.····
-037d56	$Choisis ton
-037d64	$sous-marin.
+037d56	$Choisis un
+037d64	$sous-marin
 037ef2	#Jet.:%7ld#Exp.:%7ld
 #! --- sonar
 038032	$FIN
@@ -93,7 +93,7 @@
 03875c	$GRENADE
 03876d	$LEURRE
 038790	$Acheté !
-03879a	$Vendu!
+03879a	Vendu !
 0387aa	$OK ?
 0387b2	·Oui··Non
 0387bc	$OK ?
@@ -180,7 +180,7 @@
 040522	Cible:
 04052a	PV···:%6ld
 040536	PV···:··????
-0405d0	#Réparé
+0405d0	#Réparé·
 040ca0	Automate
 040caf	Monstre
 040cbe	Hollandais

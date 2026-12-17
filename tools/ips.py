@@ -10,11 +10,15 @@ MAX = 0xFFFF
 
 
 def fabrique(a, b):
-    a = a + bytes(len(b) - len(a)) if len(a) < len(b) else a
+    # Added part (beyond the original ROM): EVERY byte is written. Never assume it is
+    # zero-filled: depending on the patcher, the extension is filled with 00 or FF.
+    n0 = len(a)
+    if len(a) < len(b):
+        a = a + bytes(((x ^ 1) for x in b[len(a):]))   # differs everywhere
     out = bytearray(b'PATCH')
     i = 0
     while i < len(b):
-        if a[i] == b[i] and i < len(a):
+        if a[i] == b[i] and i < n0:
             i += 1
             continue
         j = i
@@ -74,8 +78,10 @@ def main():
     else:
         b = open(x, 'rb').read()
         res = fabrique(a, b)
-        if applique(a, res) != b:
-            raise SystemExit('ERREUR : le patch ne redonne pas la ROM visée')
+        for fill in (0x00, 0xFF):              # must not depend on how the ROM is extended
+            base = a + bytes([fill]) * max(0, len(b) - len(a))
+            if applique(base, res) != b or applique(a, res) != b:
+                raise SystemExit('ERREUR : le patch ne redonne pas la ROM visée (remplissage %02X)' % fill)
     tmp = sortie + '.tmp'
     open(tmp, 'wb').write(res)
     os.replace(tmp, sortie)

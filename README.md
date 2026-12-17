@@ -25,8 +25,8 @@ Le patch correspondant à **votre** version du jeu :
 
 | Version | Patch |
 |---|---|
-| Matt's Version | `patch/DiveAlert_FR_v1.0_Matt.ips` |
-| Becky's Version | `patch/DiveAlert_FR_v1.0_Becky.ips` |
+| Matt's Version | `patch/DiveAlert_FR_v1.1_Matt.ips` |
+| Becky's Version | `patch/DiveAlert_FR_v1.1_Becky.ips` |
 
 et le mode d'emploi : `patch/DiveAlert_FR_Manuel.pdf`.
 
@@ -67,7 +67,7 @@ Fabriquez une fois pour toutes une ROM patchée :
 - ou avec l'outil fourni (Python 3) :
 
   ```
-  python tools/ips.py apply "Dive Alert - Becky's Version (USA, Europe).ngc" patch/DiveAlert_FR_v1.0_Becky.ips DiveAlert_Becky_FR.ngc
+  python tools/ips.py apply "Dive Alert - Becky's Version (USA, Europe).ngc" patch/DiveAlert_FR_v1.1_Becky.ips DiveAlert_Becky_FR.ngc
   ```
 
 Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel que soit l'outil :
@@ -75,10 +75,18 @@ Depuis la ROM d'origine attendue, la ROM obtenue doit avoir ces empreintes, quel
 | | Matt's Version (FR) | Becky's Version (FR) |
 |---|---|---|
 | Taille | 4 194 304 octets | 4 194 304 octets |
-| CRC32 | `53682CB8` | `1D229243` |
-| SHA-1 | `181b969d3c302f5b382ecef25d41cd7d5f0a2114` | `7d33ba91ac4c125794c48d03e51199f674b9ffc6` |
+| CRC32 | `61D6AFD3` | `2F9C1128` |
+| SHA-1 | `fd9e67132c76bfbeeda3704629f80e57dfd6de31` | `9469a0f6bc5238ab79268ac7703cad8403862e6f` |
 
-## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.0)
+## 1.4 Ce qui a été vérifié, ce qui ne l'a pas été (v1.1)
+
+**Nouveau en v1.1** :
+- correction du fichier de patch : la v1.0 laissait à l'outil de patch le soin de remplir une partie de la
+  zone ajoutée (2 Mio → 4 Mio) avec des zéros ; certains outils la remplissent avec des FF, ce qui abîmait
+  le jeu (lettre manquante à l'écran titre, glitchs à la saisie du nom, dialogues absents). Le patch écrit
+  maintenant tout lui-même ;
+- majuscules accentuées redessinées à la hauteur des autres majuscules (ÉQUIPER, ENTRÉE, ÉMERGE…) ;
+- « Choisis un sous-marin » ne déborde plus de son cadre ; « Réparé ! » et « Vendu ! » avec l'espace.
 
 Vérifié à l'émulateur, dans les deux versions : présentation et prologue, écran titre, création de partie
 (nom, choix et nom du Navicom, choix et nom du SAS), scène d'ouverture, première mission (sonar, combat,
